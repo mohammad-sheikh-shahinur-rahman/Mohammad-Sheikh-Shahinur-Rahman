@@ -7,8 +7,8 @@
 <h1>Mohammad Sheikh Shahinur Rahman</h1>
 
 <p>
-  <b>Software Engineer · CTO at <a href="https://amadersomaj.com">IT Amadersomaj Inc.</a> · Rust &amp; Kotlin/Android Developer · Cybersecurity Researcher · Author of 36+ Books</b><br/>
-  <sub>Dhaka, Bangladesh — Building open-source, offline-first software including <b>Recova Studio</b>, <b>Pixora Studio</b> (Rust), <b>Elyora</b> (Kotlin &amp; Jetpack Compose), and <b>FrameCut Studio</b> (Rust).</sub>
+  <b>Software Engineer · CTO at <a href="https://amadersomaj.com">IT Amadersomaj Inc.</a> · Rust, Flutter &amp; Kotlin/Android Developer · Cybersecurity Researcher · Author of 36+ Books</b><br/>
+  <sub>Dhaka, Bangladesh — Building open-source, offline-first software including <b>Recova Studio</b>, <b>Pixora Studio</b> (Rust), <b>Elyora</b> (Kotlin &amp; Compose), <b>Wordly</b> (Flutter), and <b>FrameCut Studio</b> (Rust).</sub>
 </p>
 
 <p>
@@ -69,6 +69,7 @@
 | | |
 |--|--|
 | 🦀 | Building **[Pixora Studio](https://github.com/mohammad-sheikh-shahinur-rahman/Pixora-Studio-Professional-Photo-Editor)** — a native, GPU-accelerated professional photo editor written *entirely in Rust*: true PSD fidelity, no subscriptions, no webviews, no telemetry |
+| 💙 | **Flutter & Cross-Platform Mobile Engineer** — Author of bestselling book **[Flutter](https://www.rokomari.com/book/433820/flutter)** (4th reprint!); building high-performance mobile apps like **[Wordly](https://github.com/mohammad-sheikh-shahinur-rahman/Wordly)** & **[Elyora](https://github.com/mohammad-sheikh-shahinur-rahman/Elyora-Learn-Every-Language)** |
 | 📚 | **36+ published books** — poetry 🔔, cybersecurity & pentesting 🛡️, software engineering 💻 — published by *আমাদের সমাজ প্রকাশনী* (24 of them featured on [Rokomari](https://www.rokomari.com/book/author/126602/mohammad-sheikh-shahinur-rahman)) |
 | 🎓 | BSc in Software Engineering — **[HKUST](https://www.hkust.edu.hk/)** |
 | 🛡️ | Digital forensics & bug-bounty researcher — evidence-driven by training, imagination-driven by craft |
@@ -91,7 +92,7 @@
 
 <img src="https://skillicons.dev/icons?i=rust,kotlin,androidstudio,cpp,c,dart,flutter,java,python,js,ts,cs,php,html,css,git,linux,githubactions&perline=18" alt="tech stack"/>
 
-**⚡ Rust is my main weapon** — systems programming, GPU pipelines (wgpu), file-format parsing (PSD/ICC) and a zero-crash security model.
+**⚡ Rust, Flutter &amp; Kotlin/Android** — systems programming, high-performance cross-platform mobile &amp; desktop apps, GPU pipelines (wgpu), and zero-crash architectures.
 
 </div>
 
@@ -197,6 +198,7 @@
 | | |
 |--|--|
 | 🎞️ **[FrameCut Studio](https://github.com/mohammad-sheikh-shahinur-rahman/FrameCut-Studio-Windows)** · `Rust / D3D12 / WGPU` | Enterprise-grade native Windows NLE video editor — 100% on-device, 3-way color wheels & curves, audio DSP, zero cloud uploads |
+| 📖 **[Wordly](https://github.com/mohammad-sheikh-shahinur-rahman/Wordly)** · `Flutter / Dart` | Zero-to-Hero English Learning Super App — offline-first, Flutter Android, 20 educational games, SM-2 SRS & IELTS/TOEFL mocks |
 | 🖱️ **[MouseSense](https://github.com/mohammad-sheikh-shahinur-rahman/MouseSense)** · `Kotlin` | High-performance wireless PC mouse, keyboard & trackpad with Wi-Fi auto-detection and Bluetooth HID |
 | 🫧 **[Carbon Launcher](https://github.com/mohammad-sheikh-shahinur-rahman/Carbon-liquid-glass-smart-launcher)** · `Kotlin` | Liquid-glass smart Android launcher crafted with modern Material aesthetics |
 | 🎬 **[Recova Studio](https://github.com/mohammad-sheikh-shahinur-rahman/Recova-Studio)** · `TypeScript` | Offline-first screen recorder & AI video editor with smooth cursor effects — plus its own [wiki & ports](https://github.com/mohammad-sheikh-shahinur-rahman/RECOVA-STUDIO-WIKI) |
