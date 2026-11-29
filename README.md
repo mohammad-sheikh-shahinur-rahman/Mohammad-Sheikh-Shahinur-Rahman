@@ -254,7 +254,7 @@
 ## 📰 Latest Writing & Releases
 
 <div align="center">
-<sub>✨ স্বয়ংক্রিয়-আপডেট — আমার নতুন ব্লগ পোস্ট এবং Pixora Studio-র রিলিজ এখানেই ভেসে আসে</sub>
+<sub>✨ স্বয়ংক্রিয়-আপডেট — আমার নতুন ব্লগ পোস্ট এবং Recova Studio, Pixora Studio ও Elyora-র রিলিজ এখানেই ভেসে আসে</sub>
 </div>
 
 <!-- BLOG-POST-LIST:START -->
@@ -315,7 +315,7 @@
 
 <div align="center">
 
-Open to **open-source collaborations**, **systems & Android architecture**, **security research**, and **technical consulting** at **IT Amadersomaj Inc.**
+Open to **open-source collaborations**, **systems, Flutter &amp; Android architecture**, **security research**, and **technical consulting** at **IT Amadersomaj Inc.**
 
 [![Portfolio](https://img.shields.io/badge/%F0%9F%8C%90-Website-0a0e14?style=for-the-badge)](https://shahinurrahman.com/)
 [![IT Amadersomaj](https://img.shields.io/badge/%F0%9F%8F%A2-IT_Amadersomaj_Inc.-6750A4?style=for-the-badge)](https://amadersomaj.com/)

@@ -16,8 +16,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Pull the newest blog posts and Pixora Studio releases
+      - name: Pull the newest blog posts and flagship software releases
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          feed_list: "https://medium.com/feed/@shahinalam3546,https://github.com/mohammad-sheikh-shahinur-rahman/Pixora-Studio-Professional-Photo-Editor/releases.atom"
+          feed_list: "https://medium.com/feed/@shahinalam3546,https://github.com/mohammad-sheikh-shahinur-rahman/RECOVA-STUDIO-WIKI/releases.atom,https://github.com/mohammad-sheikh-shahinur-rahman/Pixora-Studio-Professional-Photo-Editor/releases.atom,https://github.com/mohammad-sheikh-shahinur-rahman/Elyora-Learn-Every-Language/releases.atom"
           max_post_count: "8"
