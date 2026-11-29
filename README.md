@@ -8,15 +8,16 @@
 
 <p>
   <b>Software Engineer · CTO at <a href="https://amadersomaj.com">IT Amadersomaj Inc.</a> · Rust &amp; Kotlin/Android Developer · Cybersecurity Researcher · Author of 36+ Books</b><br/>
-  <sub>Dhaka, Bangladesh — Building open-source, offline-first software including <b>Pixora Studio</b> (Rust), <b>Elyora</b> (Kotlin &amp; Jetpack Compose), and <b>FrameCut Studio</b> (Rust).</sub>
+  <sub>Dhaka, Bangladesh — Building open-source, offline-first software including <b>Recova Studio</b>, <b>Pixora Studio</b> (Rust), <b>Elyora</b> (Kotlin &amp; Jetpack Compose), and <b>FrameCut Studio</b> (Rust).</sub>
 </p>
 
 <p>
   <a href="#-about-me">About</a> ·
   <a href="#-tech-stack">Tech Stack</a> ·
+  <a href="#-recova-studio--flagship-video-studio">Recova Studio</a> ·
   <a href="#-pixora-studio--flagship">Pixora Studio</a> ·
   <a href="#-elyora--learn-every-language--flagship-android">Elyora</a> ·
-  <a href="#-more-projects">Projects</a> ·
+  <a href="https://github.com/mohammad-sheikh-shahinur-rahman?tab=projects">Projects Roadmap</a> ·
   <a href="#-the-bookshelf--36-published">Bookshelf</a> ·
   <a href="#%EF%B8%8F-cybersecurity--research-spotlight">Security</a> ·
   <a href="#-github-stats">Stats</a> ·
@@ -93,6 +94,42 @@
 **⚡ Rust is my main weapon** — systems programming, GPU pipelines (wgpu), file-format parsing (PSD/ICC) and a zero-crash security model.
 
 </div>
+
+![](https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=6,11,20)
+
+## 🎬 [Recova Studio](https://github.com/mohammad-sheikh-shahinur-rahman/RECOVA-STUDIO-WIKI) — Flagship Video Studio
+
+<div align="center">
+  <a href="https://mohammad-sheikh-shahinur-rahman.github.io/RECOVA-STUDIO-WIKI/">
+    <img src="https://raw.githubusercontent.com/mohammad-sheikh-shahinur-rahman/RECOVA-STUDIO-WIKI/main/assets/recova-logo.png" width="110" alt="Recova Studio logo" style="border-radius: 20px;"/>
+  </a>
+
+<br/>
+<b>Screen Recording Meets Hollywood Video Editing · 100% Offline &amp; Private AI</b><br/>
+<sub>Modern Windows &amp; macOS studio featuring <b>3D Device Mockups</b>, <b>CapCut-Style Karaoke Captions</b> with local Whisper AI, <b>AI Auto-Zoom</b>, and <b>NVIDIA NVENC 4K60 Acceleration</b>.</sub><br/><br/>
+
+[![Live Website](https://img.shields.io/badge/%F0%9F%8C%90-Live_Website-06b6d4?style=flat-square)](https://mohammad-sheikh-shahinur-rahman.github.io/RECOVA-STUDIO-WIKI/)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Get_v1.2.2-0078d4?style=flat-square&logo=microsoft)](https://apps.microsoft.com/detail/9pkq761db2ln?hl=en-GB&gl=BD)
+[![Download MSIX](https://img.shields.io/badge/%E2%AC%87-Download_MSIX_v1.2.2-6366f1?style=flat-square)](https://github.com/mohammad-sheikh-shahinur-rahman/RECOVA-STUDIO-WIKI/releases)
+[![Docs Wiki](https://img.shields.io/badge/%F0%9F%93%96-Documentation_Wiki-8b5cf6?style=flat-square)](https://mohammad-sheikh-shahinur-rahman.github.io/RECOVA-STUDIO-WIKI/docs.html)
+[![Active Roadmap Board](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F-Active_Roadmap_Board-22c55e?style=flat-square)](https://github.com/users/mohammad-sheikh-shahinur-rahman/projects/4)
+[![Repo](https://img.shields.io/badge/%E2%AD%90-Star_on_GitHub-f7c744?style=flat-square)](https://github.com/mohammad-sheikh-shahinur-rahman/Recova-Studio/stargazers)
+
+</div>
+
+- 🖱️ **AI Auto-Zoom Generator** — Scans clicks and typing to generate buttery-smooth cinematic bezier camera zooms
+- 💻 **3D Device Mockups** — Wrap recordings in MacBook Pro 16", iPhone 16 Pro, iPad Pro with dynamic 3D tilt
+- 💬 **CapCut-Style Karaoke Captions** — Local Whisper AI word-by-word active highlighting (100% offline & private)
+- 📊 **Social Video Progress Bar** — Trendy animated neon & gradient retention loading bars
+- 🎧 **Multi-Track Isolated Audio Stems** — Export system audio and mic voice as isolated WAV stems
+- ⚡ **NVIDIA NVENC & Metal Acceleration** — 4K60 rendering pipeline with zero cloud lag
+
+<p align="center">
+  <a href="https://mohammad-sheikh-shahinur-rahman.github.io/RECOVA-STUDIO-WIKI/">
+    <img src="https://raw.githubusercontent.com/mohammad-sheikh-shahinur-rahman/RECOVA-STUDIO-WIKI/main/assets/recova-editor-ui.png" width="85%" alt="Recova Studio Editor UI" style="border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);"/>
+  </a><br/>
+  <sub>Interactive NLE timeline with speed curves, 3D LUT color grading, and WebGPU hardware acceleration.</sub>
+</p>
 
 ![](https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=6,11,20)
 
