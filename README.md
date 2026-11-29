@@ -258,6 +258,7 @@
 </div>
 
 <!-- BLOG-POST-LIST:START -->
+- [Recova Studio v1.2.2 &lpar;Official Release&rpar;](https://github.com/mohammad-sheikh-shahinur-rahman/RECOVA-STUDIO-WIKI/releases/tag/v1.2.2)
 - [Elyora v2.1.0](https://github.com/mohammad-sheikh-shahinur-rahman/Elyora-Learn-Every-Language/releases/tag/v2.1.0)
 - [Elyora v2.0.0](https://github.com/mohammad-sheikh-shahinur-rahman/Elyora-Learn-Every-Language/releases/tag/v2.0.0)
 - [Pixora Studio v0.15.1](https://github.com/mohammad-sheikh-shahinur-rahman/Pixora-Studio-Professional-Photo-Editor/releases/tag/v0.15.1)
@@ -265,7 +266,6 @@
 - [Still using XAMPP, WAMP, or Laragon?](https://medium.com/@shahinalam3546/still-using-xampp-wamp-or-laragon-d65bc07c460f?source=rss-1ba061d5d6c8------2)
 - [Meet BanglaHost — Your Modern Local Web Development Ecosystem for Windows](https://medium.com/@shahinalam3546/meet-banglahost-your-modern-local-web-development-ecosystem-for-windows-c9f8f9032b7f?source=rss-1ba061d5d6c8------2)
 - [“ — 403](https://medium.com/@shahinalam3546/403-633aeb8993e7?source=rss-1ba061d5d6c8------2)
-- [BanglaHost: A Modern Alternative to Traditional Local Development Environments](https://medium.com/@shahinalam3546/banglahost-a-modern-alternative-to-traditional-local-development-environments-12c4a8976be1?source=rss-1ba061d5d6c8------2)
 <!-- BLOG-POST-LIST:END -->
 
 ![](https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=6,11,20)
